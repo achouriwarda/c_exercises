@@ -1,5 +1,5 @@
 #include<stdio.h>
-int main ()
+int main () // type and signale of nomber
 { int x;
     printf("enter a num:\n");
     scanf("%d",&x);
@@ -19,4 +19,5 @@ int main ()
         }  
     }
     return 0;
+
 }
